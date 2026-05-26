@@ -31,7 +31,7 @@ The design goal is:
 
 This architecture is especially useful in:
 
-* Credit risk
+* Credit risk https://www.kaggle.com/datasets/wordsforthewise/lending-club/data
 * Fraud detection
 * AML systems
 * Financial stress testing
